@@ -1,0 +1,106 @@
+/* Global reset */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page layout */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+/* Header styles */
+h1 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 40px;
+}
+
+/* Controls section */
+.controls {
+  margin-bottom: 30px;
+}
+
+/* Number input */
+.controls input {
+  width: 80px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  font-size: 16px;
+  margin-right: 10px;
+  background-color: white;
+}
+
+/* Buttons */
+.controls button {
+  padding: 8px 18px;
+  font-size: 16px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.controls button:hover {
+  background: #444;
+}
+
+/* Palette layout */
+.palette {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Color card */
+.card {
+  width: 170px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Color preview block */
+.color {
+  height: 180px;
+}
+
+/* Color info section */
+.info {
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* Hex value */
+.hex {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Clickable values */
+.info div {
+  margin: 2px 0;
+  cursor: pointer;
+}
+
+.info div:hover {
+  text-decoration: underline;
+}
